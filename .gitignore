@@ -1,0 +1,15 @@
+# Virtual environment
+env/
+
+# Dataset (downloaded by torchvision) and training outputs
+data/
+outputs/
+
+# Python
+__pycache__/
+
+# Editor settings
+.vscode/
+
+# macOS
+.DS_Store
